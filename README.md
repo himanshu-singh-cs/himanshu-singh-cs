@@ -23,7 +23,7 @@
 - CI/CD
 
 ## 📫 Connect with Me
-- LinkedIn: linkedin.com/in/himanshu-singh-093231333
+- LinkedIn: https://www.linkedin.com/in/himanshu-singh-093231333
 - GitHub: https://github.com/himanshu-singh-cs
 
 ⭐ Thanks for visiting my profile!
