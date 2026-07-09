@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi 👋, I'm Himanshu Singh
 
-<!--
-**himanshu-singh-cs/himanshu-singh-cs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- 🎓 B.Tech CSE Student
+- 💼 Internship in Development at KSolves India Limited
+- 🌱 Currently learning Linux, DevOps, Docker, Git, Networking
+- 🎯 Goal: Become a DevOps Engineer
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
+- Linux
+- Git & GitHub
+- Docker
+- Java
+- Bash
+- Networking
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently Learning
+- Linux Administration
+- Docker
+- Jenkins
+- Kubernetes
+- Ansible
+- CI/CD
+
+## 📫 Connect with Me
+- LinkedIn: linkedin.com/in/himanshu-singh-093231333
+- GitHub: https://github.com/himanshu-singh-cs
+
+⭐ Thanks for visiting my profile!
